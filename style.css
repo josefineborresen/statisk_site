@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/*generelt*/
+
+body {
+  margin: 30px;
+}
+
+p {
+  line-height: 20px;
+}
+
+/*forside*/
+
+button {
+  padding: 20px;
+  font-size: 20px;
+  width: 500px;
+}
+
+.category_list_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/*produktliste*/
+
+article {
+  padding: 20px;
+}
+
+.category {
+  font-size: 14px;
+}
+
+.product_list_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.list_info {
+  line-height: 20px;
+}
+
+.udsolgt {
+  opacity: 0.5;
+  color: red;
+  font-size: 30px;
+}
+
+/*produkt*/
+
+.product_info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.add_to_basket {
+  background-color: lightgray;
+}
